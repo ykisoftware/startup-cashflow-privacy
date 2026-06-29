@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - StartupCashFlow</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif;
+      background: #f7f8fa; color: #1a1a1a; line-height: 1.8;
+    }
+    .header {
+      background: linear-gradient(135deg, #16a34a, #065f46);
+      color: #fff; padding: 48px 20px; text-align: center;
+    }
+    .header h1 { font-size: 26px; margin-bottom: 6px; }
+    .header p { opacity: .9; font-size: 14px; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    .lang-nav { text-align: center; margin: 24px 0; }
+    .lang-nav a {
+      display: inline-block; margin: 0 8px; padding: 8px 18px;
+      background: #fff; border: 1px solid #d1d5db; border-radius: 8px;
+      color: #065f46; text-decoration: none; font-weight: 600; font-size: 14px;
+    }
+    section.policy { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 28px 26px; margin-bottom: 28px; }
+    h2 { font-size: 21px; color: #065f46; margin-bottom: 4px; }
+    .meta { color: #6b7280; font-size: 13px; margin-bottom: 18px; }
+    h3 { font-size: 16px; margin: 22px 0 8px; color: #111827; }
+    p, li { font-size: 15px; color: #374151; }
+    ul { margin: 8px 0 8px 22px; }
+    .callout { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 14px 16px; border-radius: 6px; margin: 16px 0; }
+    a { color: #047857; }
+    footer { text-align: center; color: #9ca3af; font-size: 12px; padding: 24px 20px 48px; }
+    code { background: #f3f4f6; padding: 1px 6px; border-radius: 4px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>StartupCashFlow — Privacy Policy</h1>
+    <p>YKI System Consulting LLC · Last updated: 2026-06-30 · v1.1</p>
+  </div>
+
+  <div class="wrap">
+    <div class="lang-nav">
+      <a href="#ja">日本語</a>
+      <a href="#en">English</a>
+      <a href="#data-deletion">アカウント・データ削除 / Data Deletion</a>
+    </div>
+
+    <section class="policy" id="ja">
+      <h2>プライバシーポリシー（日本語）</h2>
+      <div class="meta">施行日: 2026年6月30日 ／ 運営: YKI System Consulting LLC</div>
+
+      <h3>1. はじめに</h3>
+      <p>StartupCashFlow（以下「本アプリ」）は、YKI System Consulting LLC が運営しています。本ポリシーは、本アプリの利用を通じて収集する情報の取り扱いを説明するものです。</p>
+
+      <h3>2. 収集する情報</h3>
+      <p><strong>a) アカウント情報</strong></p>
+      <ul>
+        <li>メールアドレス</li>
+        <li>パスワード（セキュアなハッシュとして保存。平文では保存しません）</li>
+      </ul>
+      <p><strong>b) 財務データ（利用者が本アプリに入力したもの）</strong></p>
+      <ul>
+        <li>資金源のラベルと金額（銀行口座名・残高など）</li>
+        <li>月間バーンレートの設定値</li>
+        <li>アラート閾値の設定値</li>
+        <li>資金取引レコード（残高変更履歴）</li>
+      </ul>
+      <p><strong>c) 端末・プッシュ通知トークン</strong>（プッシュ通知を有効にした場合のみ）</p>
+      <ul>
+        <li>Firebase Cloud Messaging（FCM）トークン — ランウェイアラート通知の送信のみに使用</li>
+        <li>端末の種類（Android / iOS）</li>
+      </ul>
+
+      <h3>3. 情報の利用目的</h3>
+      <ul>
+        <li>アカウント管理・認証</li>
+        <li>ランウェイのリアルタイム計算と表示</li>
+        <li>プッシュ通知の送信（閾値を下回った場合）</li>
+        <li>CSVエクスポートの生成</li>
+      </ul>
+
+      <h3>4. データの保管とセキュリティ</h3>
+      <ul>
+        <li>データは Supabase（AWS上でホスト）に保存。行レベルセキュリティ（RLS）によりユーザーごとに厳密に分離します。</li>
+        <li>転送時（TLS 1.2+）および保管時（AES-256）に暗号化します。</li>
+      </ul>
+
+      <h3>5. 第三者への提供</h3>
+      <p>個人データや財務データを第三者に販売・提供・貸与することは一切ありません。以下のサービス提供者とのみ共有します。</p>
+      <ul>
+        <li>Supabase（データ保管・認証）</li>
+        <li>Firebase / Google（プッシュ通知）</li>
+        <li>RevenueCat（購入・エンタイトルメント管理。アプリのユーザーIDと購入状態のみ共有。財務データは共有しません）</li>
+        <li>法令・裁判所命令等に基づく場合</li>
+      </ul>
+
+      <h3>6. 課金について</h3>
+      <p>本アプリは7日間の無料体験後、¥290の買い切り（1回のお支払いで永続利用）です。サブスクリプション（月額課金）はありません。決済は Google Play を通じて処理され、当社がカード情報を取得・保存することはありません。</p>
+
+      <h3>7. データの保持と削除</h3>
+      <p>アカウントが有効な期間、関連するすべてのデータを保持します。アカウントと全データの削除を希望する場合は、下記「アカウント・データ削除」の手順に従ってください。リクエスト受領後30日以内に対応します。</p>
+
+      <h3>8. お問い合わせ</h3>
+      <p>メール: <a href="mailto:uz.numata@gmail.com">uz.numata@gmail.com</a><br>アプリ: StartupCashFlow（<code>com.ykisystem.startupcashflow</code>）</p>
+    </section>
+
+    <section class="policy" id="en">
+      <h2>Privacy Policy (English)</h2>
+      <div class="meta">Effective: 2026-06-30 · Operated by YKI System Consulting LLC</div>
+
+      <h3>1. Introduction</h3>
+      <p>StartupCashFlow ("we", "our", or "us") is operated by YKI System Consulting LLC. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application (the "App").</p>
+
+      <h3>2. Information We Collect</h3>
+      <p><strong>a) Account Information</strong></p>
+      <ul>
+        <li>Email address</li>
+        <li>Password (stored as a secure hash — we never store plaintext passwords)</li>
+      </ul>
+      <p><strong>b) Financial Data (entered by you in the App)</strong></p>
+      <ul>
+        <li>Fund source labels and amounts (e.g., bank account names and balances)</li>
+        <li>Monthly burn rate settings</li>
+        <li>Alert threshold settings</li>
+        <li>Fund transaction records (balance changes)</li>
+      </ul>
+      <p><strong>c) Device &amp; Push Notification Token</strong> (only if you enable push notifications)</p>
+      <ul>
+        <li>Firebase Cloud Messaging (FCM) token — used solely to send you runway alert notifications</li>
+        <li>Device type (Android/iOS)</li>
+      </ul>
+
+      <h3>3. How We Use Your Information</h3>
+      <ul>
+        <li>Account management and authentication</li>
+        <li>Real-time runway calculation and display</li>
+        <li>Push notifications when your runway drops below your set threshold</li>
+        <li>On-demand CSV export of your transaction history</li>
+      </ul>
+
+      <h3>4. Data Storage and Security</h3>
+      <ul>
+        <li>All data is stored on Supabase (hosted on AWS), which uses PostgreSQL with row-level security (RLS). Your data is isolated per user at the database level.</li>
+        <li>Data is encrypted in transit (TLS 1.2+) and at rest (AES-256).</li>
+      </ul>
+
+      <h3>5. Data Sharing</h3>
+      <p>We do not sell, rent, or trade your personal or financial data to third parties. We share data only with:</p>
+      <ul>
+        <li>Supabase (data storage and authentication)</li>
+        <li>Firebase / Google (push notifications)</li>
+        <li>RevenueCat (purchase &amp; entitlement management): we share your app user ID and purchase status only. No financial data is shared.</li>
+        <li>Legal requirements: if required by law, court order, or government authority</li>
+      </ul>
+
+      <h3>6. Billing</h3>
+      <p>The App offers a 7-day free trial, after which it is a ¥290 one-time purchase (pay once, use forever). There is no subscription or monthly fee. Payments are processed through Google Play; we never receive or store your card details.</p>
+
+      <h3>7. Data Retention &amp; Deletion</h3>
+      <p>Your account and associated data are retained while your account is active. To delete your account and all data, follow the "Account &amp; Data Deletion" steps below. We process requests within 30 days.</p>
+
+      <h3>8. Contact Us</h3>
+      <p>Email: <a href="mailto:uz.numata@gmail.com">uz.numata@gmail.com</a><br>App: StartupCashFlow (<code>com.ykisystem.startupcashflow</code>)</p>
+    </section>
+
+    <section class="policy" id="data-deletion">
+      <h2>アカウント・データ削除 / Account &amp; Data Deletion</h2>
+      <div class="meta">StartupCashFlow (com.ykisystem.startupcashflow)</div>
+      <div class="callout">
+        <p><strong>日本語:</strong> アカウントと、関連するすべてのデータ（メールアドレス、資金源、残高、取引履歴を含む）の削除をご希望の場合は、<a href="mailto:uz.numata@gmail.com?subject=Account%20Deletion%20Request%20-%20StartupCashFlow">uz.numata@gmail.com</a> 宛に、登録メールアドレスを記載の上「アカウント削除希望」とご連絡ください。受領後30日以内に、保存されたすべての個人データおよび財務データを完全に削除します。</p>
+      </div>
+      <div class="callout">
+        <p><strong>English:</strong> To request deletion of your account and all associated data (including your email address, fund sources, balances, and transaction history), email <a href="mailto:uz.numata@gmail.com?subject=Account%20Deletion%20Request%20-%20StartupCashFlow">uz.numata@gmail.com</a> from or stating your registered email address with the subject "Account Deletion Request." We will permanently delete all stored personal and financial data within 30 days of receipt.</p>
+      </div>
+      <p>削除後、データの復元はできません。/ Deleted data cannot be recovered.</p>
+    </section>
+  </div>
+
+  <footer>© 2026 YKI System Consulting LLC · StartupCashFlow</footer>
+</body>
+</html>
